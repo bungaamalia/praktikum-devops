@@ -10,3 +10,19 @@ Email   : bungaamaliakharismawati@gmail.com
 Linkedin:
 Github  : https://github.com/bungaamalia
 Alamat  : Jabon, Banyakan, Kediri
+
+Tentang Saya:
+Mahasiswa semester 4 
+
+Pendidikan :
+1.  SMK Negeri 1 Kota Kediri (TKJ)
+    2018-2021
+
+Pengalaman Kerja :
+1.  Guru Les
+
+Keahlian Teknis
+
+1. python
+2. html
+3. kotlin
