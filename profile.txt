@@ -38,3 +38,8 @@ hobi & Minat
 3. tidur
 4. menonton series
 5. beli merch 
+
+Proyek portofolio
+1. Sistem infomasi akademik
+2. Aplikasi manajemen inventaris
+3. Website company profile
