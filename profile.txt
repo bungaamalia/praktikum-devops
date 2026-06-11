@@ -5,7 +5,9 @@ Jenis Kelamin   : Perempuan
 Status  : Mahasiswa
 Alamat  : Jabon, Banyakan, Kediri
 
-Kontak  : 08123456789
+
+Kontak 1 : 08123456789
+Kontak 2 : 085733885425
 Email   : bungaamaliakharismawati@gmail.com
 Linkedin:
 Github  : https://github.com/bungaamalia
